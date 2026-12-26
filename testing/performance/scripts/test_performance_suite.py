@@ -10,6 +10,7 @@ from __future__ import annotations
 import concurrent.futures
 import csv
 import json
+import os
 import pathlib
 import socket
 import statistics
@@ -51,9 +52,10 @@ def _free_port() -> int:
 @pytest.fixture(scope="session")
 def vite_preview_url():
     port = _free_port()
+    npm_bin = "npm.cmd" if os.name == "nt" else "npm"
     proc = subprocess.Popen(
         [
-            "npm.cmd",
+            npm_bin,
             "--prefix",
             str(REPO_ROOT / "SafeCarWeb"),
             "run",

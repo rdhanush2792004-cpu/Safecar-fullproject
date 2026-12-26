@@ -1,17 +1,26 @@
 name: Load and Performance Testing
 
 on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'testing/performance/**'
+      - '.github/workflows/performance-tests.yml'
   workflow_dispatch:
     inputs:
       virtual_users:
-        description: 'Number of simulated virtual users (k6)'
+        description: 'Number of simulated virtual users (Locust/k6)'
         required: false
         default: '10'
         type: string
 
+permissions:
+  contents: read
+  actions: read
+
 jobs:
   performance-benchmarks:
-    name: SafeCarWeb Performance & k6 Load Benchmarks
+    name: SafeCarWeb Performance & Load Benchmarks
     runs-on: ubuntu-latest
 
     steps:
@@ -43,6 +52,16 @@ jobs:
             --junitxml=testing/performance/reports/performance_junit.xml \
             --html=testing/performance/reports/performance_report.html \
             --self-contained-html
+
+      - name: Publish Performance Summary
+        if: always()
+        run: |
+          echo "### SafeCar Load & Performance Results" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f testing/performance/reports/performance_metrics.csv ]; then
+            echo '```csv' >> "$GITHUB_STEP_SUMMARY"
+            cat testing/performance/reports/performance_metrics.csv >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Upload Performance Reports
         if: always()
