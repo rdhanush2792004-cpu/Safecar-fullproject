@@ -1,0 +1,253 @@
+<resources>
+    <string name="app_name">SafeCar</string>
+    <string name="profile">Profile</string>
+    <string name="user">User</string>
+    <string name="feedback">Feedback</string>
+    <string name="support">Support</string>
+    <string name="logout">Logout</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="call_now">Call Now</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="rate_us">Rate SafeCar</string>
+    <string name="feedback_help">Your feedback helps us improve!</string>
+    <string name="home">Home</string>
+    <string name="system_active">SYSTEM ACTIVE</string>
+    <string name="ai_diagnostics">AI Diagnostics</string>
+    <string name="select_vehicle">Select Vehicle</string>
+    <string name="full_scan">Start Full Scan</string>
+    <string name="interior">Interior</string>
+    <string name="exterior">Exterior</string>
+    <string name="paperwork">Paperwork</string>
+    <string name="recent_history">RECENT HISTORY</string>
+    <string name="language">Select Language</string>
+    <string name="reports">Reports</string>
+    <string name="scan_now">SCAN NOW</string>
+    <string name="my_reports_history">My Reports History</string>
+    <string name="no_reports">No previous reports found. Start a scan to create your first report!</string>
+    
+    <!-- Added Keys -->
+    <string name="ai_tagline">AI-Driven Precision Diagnostics</string>
+    <string name="email_id">Email ID</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="car_number_label">Car Number (e.g. TN-01-AB-1234)</string>
+    <string name="car_number_placeholder">Enter car number</string>
+    <string name="interior_celeb_title">100% Interior Inspected!</string>
+    <string name="interior_celeb_msg">Great job! You\'ve completed the full interior diagnostic check for %1$s. Everything is looking good!</string>
+    <string name="inspection_progress">Inspection Progress</string>
+    <string name="seats_upholstery">🚗 Seats &amp; Upholstery</string>
+    <string name="exterior_celeb_title">100% Exterior Inspected!</string>
+    <string name="exterior_celeb_msg">Excellent work! You\'ve completed the full exterior diagnostic check for %1$s. The body, lights, and tires are all verified!</string>
+    <string name="paperwork_celeb_title">100% Paperwork Verified!</string>
+    <string name="paperwork_celeb_msg">Success! All essential vehicle documents for %1$s have been cross-checked and verified for authenticity.</string>
+    <string name="verification_progress">Verification Progress</string>
+    <string name="ai_history_report">AI History Report</string>
+    <string name="welcome_to">Welcome to Safe Car</string>
+    <string name="splash_subtitle">Your Smart AI Partner for Precision\nVehicle Inspection &amp; Diagnostics</string>
+    <string name="search_car_placeholder">Search car model...</string>
+    <string name="ai_comprehensive">AI COMPREHENSIVE ANALYSIS</string>
+    <string name="interior_subtitle">Cabin &amp; Tech</string>
+    <string name="exterior_subtitle">Body &amp; Paint</string>
+    <string name="paperwork_subtitle">Service History &amp; Docs</string>
+    <string name="user_recent_history">USERS RECENT HISTORY</string>
+    <string name="no_recent_inspections">No recent inspections</string>
+    <string name="support_subtitle">Get help &amp; contact us</string>
+    <string name="language_subtitle">Choose your preferred language</string>
+    <string name="logout_subtitle">Sign out from your account</string>
+    <string name="delete_account_subtitle">Permanently remove your data</string>
+
+    <string name="delete_confirm_msg">Are you absolutely sure you want to delete your account? This action is permanent and all your data will be removed forever.</string>
+    <string name="delete_action">Delete</string>
+    <string name="logout_confirm_msg">Are you sure you want to logout from your account?</string>
+    <string name="support_msg">Need help? Reach out to our team directly for any assistance.</string>
+    <string name="feedback_placeholder">Write your feedback here...</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Upload Screen Keys -->
+    <string name="add_photos_title">Add Photos</string>
+    <string name="choose_add_photos_msg">Choose how to add car photos for %1$s</string>
+    <string name="camera">Camera</string>
+    <string name="single_photo">Single Photo</string>
+    <string name="multiple_photos">Multiple Photos</string>
+    <string name="vehicle_inspection">Vehicle Inspection</string>
+    <string name="upload_header_msg">Upload car photos for AI damage detection</string>
+    <string name="photos_added_status">%1$d photo(s) added</string>
+    <string name="tap_to_add_photo">Tap to add car photo</string>
+    <string name="scanning_status">Scanning %1$d / %2$d...</string>
+    <string name="scan_photos_button">SCAN %1$d PHOTO(S)</string>
+    <string name="ai_marked_images_header">📸 AI Marked Images</string>
+    <string name="view_full_report">VIEW FULL REPORT</string>
+    <string name="scan_again">SCAN AGAIN</string>
+    <string name="ai_detection_summary">🤖 AI Detection Summary</string>
+    <string name="no_damage">No Damage</string>
+    <string name="minor_damage">Minor Damage</string>
+    <string name="moderate_damage">Moderate Damage</string>
+    <string name="severe_damage">Severe Damage</string>
+    <string name="detected_issues">Detected Issues:</string>
+    <string name="photo_index">Photo %1$d</string>
+    <string name="damage_percent_label">%1$d%% damage</string>
+    <string name="original_label">Original</string>
+    <string name="ai_marked_label">AI Marked</string>
+
+    <!-- History Screen Keys -->
+    <string name="overall_inspection_score">Overall Inspection Score</string>
+    <string name="points_verified">%1$d / %2$d points verified</string>
+    <string name="detailed_analysis">Detailed Analysis</string>
+    <string name="ai_comparison_header">📸 AI Comparison Display</string>
+    <string name="interior_analysis">Interior Analysis</string>
+    <string name="items_inspected">%1$d / %2$d Items Inspected</string>
+    <string name="cabin_electronics_msg">Cabin electronics verification</string>
+    <string name="upholstery_seat_msg">Upholstery and seat condition</string>
+    <string name="tech_features_msg">Tech features diagnostic</string>
+    <string name="exterior_analysis">Exterior Analysis</string>
+    <string name="body_panel_paint_msg">Body panel and paint check</string>
+    <string name="glass_mirror_msg">Glass and mirror integrity</string>
+    <string name="lights_signaling_msg">Lights and signaling system</string>
+    <string name="paperwork_verification">Paperwork Verification</string>
+    <string name="verified_label">%1$d / %2$d Verified</string>
+    <string name="rc_ownership_msg">RC and ownership documents</string>
+    <string name="insurance_puc_msg">Insurance and PUC validity</string>
+    <string name="service_history_msg">Service history records</string>
+    <string name="good_condition">Good Condition</string>
+    <string name="needs_attention">Needs Attention</string>
+    <string name="excellent_condition">Excellent Condition</string>
+    <string name="critical_condition">Critical Condition Detect</string>
+
+    <!-- Interior/Exterior Category Keys -->
+    <string name="completed_percent_label">%1$d%% Completed (%2$d / %3$d)</string>
+    <string name="save_progress">Save Progress</string>
+    <string name="saved_label">Saved</string>
+    <string name="awesome_label">Awesome!</string>
+    <string name="interior_category_dashboard">🧼 Dashboard &amp; Panels</string>
+    <string name="interior_category_ac">❄️ Air Conditioning</string>
+    <string name="interior_category_electronics">🔊 Electronics</string>
+    <string name="interior_category_cluster">💡 Cluster</string>
+    <string name="interior_category_doors">🚪 Doors &amp; Locks</string>
+    <string name="interior_category_cleanliness">🧴 Cleanliness</string>
+    <string name="interior_category_storage">🧳 Storage</string>
+    <string name="interior_category_safety">🛑 Safety</string>
+    <string name="interior_category_accessories">🔌 Accessories</string>
+
+    <string name="exterior_category_body">🚗 Body Panels &amp; Paint</string>
+    <string name="exterior_category_glass">🪟 Glass &amp; Mirrors</string>
+    <string name="exterior_category_lights">💡 Lights &amp; Indicators</string>
+    <string name="exterior_category_tires">🛞 Tyres &amp; Wheels</string>
+    <string name="exterior_category_safety">🚨 Safety &amp; Accessories</string>
+
+    <!-- Paperwork Keys -->
+    <string name="paper_category_rc">📄 Registration Certificate (RC)</string>
+    <string name="paper_category_insurance">🛡️ Insurance Policy</string>
+    <string name="paper_category_puc">🔧 Pollution (PUC)</string>
+    <string name="paper_category_service">🧾 Service History</string>
+    <string name="paper_category_tax">💰 Road Tax Receipt</string>
+    <string name="paper_category_loan">🏦 Loan / Hypothecation (HP)</string>
+    <string name="paper_category_ownership">🔄 Ownership Transfer</string>
+    <string name="paper_category_accident">🚨 Accident History</string>
+    <string name="paper_category_police">🔍 Police &amp; Legal Clearance</string>
+
+    <!-- Interior Items -->
+    <string name="seat_fabric_check">Seat fabric/leather condition</string>
+    <string name="driver_seat_wear">Excessive wear on driver seat</string>
+    <string name="seat_foam_sag">Seat foam sagging</string>
+    <string name="seat_adj_check">Seat adjustment working</string>
+    <string name="seat_belts_check">Seat belts condition</string>
+    
+    <string name="dashboard_cracks">Cracks on dashboard</string>
+    <string name="loose_panels">Loose panels</string>
+    <string name="dash_alignment">Dashboard alignment</string>
+    <string name="sticky_buttons">Sticky buttons</string>
+    
+    <string name="ac_cooling">AC cooling</string>
+    <string name="heater_working">Heater working</string>
+    <string name="airflow_vents">Airflow from vents</string>
+    <string name="strange_smells">Strange smells</string>
+    <string name="ac_display_working">Display working</string>
+    
+    <string name="touchscreen_check">Touchscreen</string>
+    <string name="speakers_clarity">Speakers clarity</string>
+    <string name="bluetooth_carplay">Bluetooth/CarPlay</string>
+    <string name="reverse_camera">Reverse camera</string>
+    <string name="steering_controls">Steering controls</string>
+    
+    <string name="warning_lights">Warning lights</string>
+    <string name="odometer_consistency">Odometer consistency</string>
+    <string name="speedometer_accuracy">Speedometer accuracy</string>
+    <string name="cluster_backlight">Backlight</string>
+    
+    <string name="power_windows">Power windows</string>
+    <string name="central_locking">Central locking</string>
+    <string name="door_handles">Door handles</string>
+    <string name="closing_sound">Closing sound</string>
+    
+    <string name="moldy_smell">Damp or moldy smell</string>
+    <string name="water_damage">Water damage</string>
+    <string name="mold_under_mats">Mold under mats</string>
+    <string name="fuel_chem_smell">Fuel or Chemical Smell</string>
+    
+    <string name="glove_box_check">Glove box</string>
+    <string name="cup_holders_check">Cup holders</string>
+    <string name="center_console_check">Center console</string>
+    <string name="boot_lining_check">Boot lining</string>
+    
+    <string name="airbag_indicators">Airbag indicators</string>
+    <string name="child_lock_check">Child lock</string>
+    <string name="isofix_mounts">ISOFIX mounts</string>
+    <string name="pretensioners_check">Pretensioners</string>
+    
+    <string name="interior_lights">Interior lights</string>
+    <string name="usb_ports">USB ports</string>
+    <string name="sunroof_controls">Sunroof controls</string>
+    <string name="power_mirrors">Power mirrors</string>
+
+
+    <!-- Auth Keys -->
+    <string name="msg_fill_fields">Please fill all fields</string>
+    <string name="msg_login_success">Login Successful!</string>
+    <string name="msg_login_failed">Login failed</string>
+    <string name="msg_registration_success">Registration Successful! Please Login.</string>
+    <string name="msg_registration_failed">Registration failed</string>
+
+    <!-- Report Screen Keys -->
+    <string name="ai_diagnostic_report">AI Diagnostic Report</string>
+    <string name="ai_scan_results">AI Scan Results</string>
+    <string name="complete_analysis_subtitle">Complete vehicle condition analysis</string>
+    <string name="overall_vehicle_health">Overall Vehicle Health</string>
+    <string name="overall_ai_scan">Overall AI Scan</string>
+    <string name="comprehensive_scan_msg">Comprehensive scan based on all inputs</string>
+    <string name="score_reflects_msg">Score reflects inspection completeness and status</string>
+    <string name="warning_items_missed">Warning: %1$d items missed</string>
+    <string name="please_complete_checks">Please complete all checks</string>
+    <string name="all_points_verified">All points verified</string>
+    <string name="dashboard_cabin_msg">Dashboard &amp; Cabin in order</string>
+    <string name="inspect_body_lights">Inspect body panels and lights</string>
+    <string name="body_paint_verified">Body &amp; paint quality verified</string>
+    <string name="structural_integrity_checked">Structural integrity checked</string>
+    <string name="docs_pending_msg">Warning: %1$d documents pending</string>
+    <string name="verify_rc_ins_puc">Verify RC, Insurance &amp; PUC</string>
+    <string name="all_docs_verified">All essential documents verified</string>
+    <string name="legal_service_records_clear">Legal &amp; Service records clear</string>
+    <string name="save_to_history">Save to History</string>
+    <string name="saved_to_history">Saved to History</string>
+    <string name="msg_report_saved">Report saved to history! Progress reset.</string>
+    <string name="date_label">Date: %1$s</string>
+    <string name="score_label">Score: %1$d%%</string>
+    <string name="status_good">Good</string>
+    <string name="status_fair">Fair</string>
+    <string name="status_critical">Critical</string>
+    <string name="select_your_car">Select your car</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="create_account">Create Account</string>
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_subtitle">Enter your email to receive a 6-digit OTP to reset your password.</string>
+    <string name="enter_otp">Enter 6-digit OTP</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="reset_password_button">Reset Password</string>
+    <string name="send_otp_button">Send OTP</string>
+    <string name="otp_sent_msg">OTP sent to your email.</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="reset_success_msg">Password reset successfully!</string>
+</resources>

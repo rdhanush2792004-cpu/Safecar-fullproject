@@ -1,0 +1,239 @@
+<resources>
+    <string name="app_name">SafeCar</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="user">பயனர்</string>
+    <string name="feedback">கருத்து</string>
+    <string name="support">ஆதரவு</string>
+    <string name="logout">வெளியேறு</string>
+    <string name="delete_account">கணக்கை அழி</string>
+    <string name="call_now">இப்போது அழைக்கவும்</string>
+    <string name="cancel">ரத்துச்செய்</string>
+    <string name="submit">சமர்ப்பிக்கவும்</string>
+    <string name="rate_us">எம்மை மதிப்பீடு செய்க</string>
+    <string name="feedback_help">உங்கள் கருத்து மேம்பட உதவும்!</string>
+    <string name="home">முகப்பு</string>
+    <string name="system_active">சிஸ்டம் செயல்படுகிறது</string>
+    <string name="ai_diagnostics">AI நோய் கண்டறிதல்</string>
+    <string name="select_vehicle">வாகனத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="full_scan">முழு ஸ்கேன் தொடங்கவும்</string>
+    <string name="interior">உட்புறம்</string>
+    <string name="exterior">வெளிப்புறம்</string>
+    <string name="paperwork">ஆவணங்கள்</string>
+    <string name="recent_history">சமீபத்திய வரலாறு</string>
+    <string name="language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="reports">அறிக்கைகள்</string>
+    <string name="scan_now">இப்போது ஸ்கேன் செய்</string>
+    <string name="my_reports_history">எனது அறிக்கைகள்</string>
+    <string name="no_reports">முந்தைய அறிக்கைகள் எதுவும் இல்லை. உங்கள் முதல் அறிக்கையை உருவாக்க ஸ்கேன் தொடங்கவும்!</string>
+
+    <string name="ai_tagline">AI-செயல்திறன் துல்லிய நோய் கண்டறிதல்</string>
+    <string name="email_id">மின்னஞ்சல் ஐடி</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="forgot_password">கடவுச்சொல் மறந்துவிட்டதா?</string>
+    <string name="login">உள்நுழை</string>
+    <string name="signup">பதிவு செய்க</string>
+    <string name="car_number_label">கார் எண் (உதாரணம் TN-01-AB-1234)</string>
+    <string name="car_number_placeholder">கார் எண்ணை உள்ளிடவும்</string>
+    <string name="interior_celeb_title">100% உட்புறம் ஆய்வு செய்யப்பட்டது!</string>
+    <string name="interior_celeb_msg">%1$s இன் முழு உட்புற நோயறிதல் சோதனையை முடித்துவிட்டீர்கள். எல்லாம் நன்றாக இருக்கிறது!</string>
+    <string name="inspection_progress">ஆய்வு முன்னேற்றம்</string>
+    <string name="seats_upholstery">🚗 இருக்கைகள் மற்றும் அலங்காரம்</string>
+    <string name="exterior_celeb_title">100% வெளிப்புறம் ஆய்வு செய்யப்பட்டது!</string>
+    <string name="exterior_celeb_msg">சிறந்த வேலை! %1$s இன் முழு வெளிப்புற ஆய்வு சோதனையை முடித்துவிட்டீர்கள்.</string>
+    <string name="paperwork_celeb_title">100% ஆவணங்கள் சரிபார்க்கப்பட்டன!</string>
+    <string name="paperwork_celeb_msg">வெற்றி! %1$s இன் அனைத்து அத்தியாவசிய வாகன ஆவணங்களும் சரிபார்க்கப்பட்டன.</string>
+    <string name="verification_progress">சரிபார்ப்பு முன்னேற்றம்</string>
+    <string name="ai_history_report">AI வரலாற்று அறிக்கை</string>
+    <string name="welcome_to">Safe Car-க்கு வரவேற்கிறோம்</string>
+    <string name="splash_subtitle">துல்லியமான வாகன ஆய்வு மற்றும் கண்டறிதலுக்கான உங்கள் ஸ்மார்ட் AI பார்ட்னர்</string>
+
+    <string name="search_car_placeholder">கார் மாடலைத் தேடுங்கள்...</string>
+    <string name="ai_comprehensive">AI விரிவான பகுப்பாய்வு</string>
+    <string name="interior_subtitle">கேபின் மற்றும் தொழில்நுட்பம்</string>
+    <string name="exterior_subtitle">உடல் மற்றும் பெயிண்ட்</string>
+    <string name="paperwork_subtitle">சேவை வரலாறு மற்றும் ஆவணங்கள்</string>
+    <string name="user_recent_history">பயனர்களின் சமீபத்திய வரலாறு</string>
+    <string name="no_recent_inspections">சமீபத்திய ஆய்வுகள் எதுவும் இல்லை</string>
+    <string name="support_subtitle">உதவி மற்றும் எங்களைத் தொடர்பு கொள்ளவும்</string>
+    <string name="language_subtitle">உங்களுக்கு விருப்பமான மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="logout_subtitle">உங்கள் கணக்கிலிருந்து வெளியேறவும்</string>
+    <string name="delete_account_subtitle">உங்கள் தரவை நிரந்தரமாக அகற்றவும்</string>
+
+    <string name="delete_confirm_msg">உங்கள் கணக்கை நீக்க விரும்புகிறீர்களா? இந்த செயல் நிரந்தரமானது.</string>
+    <string name="delete_action">அழி</string>
+    <string name="logout_confirm_msg">உங்கள் கணக்கிலிருந்து வெளியேற விரும்புகிறீர்களா?</string>
+    <string name="support_msg">உதவி தேவையா? உதவிக்கு நேரடியாக எங்கள் குழுவைத் தொடர்பு கொள்ளவும்.</string>
+    <string name="feedback_placeholder">உங்கள் கருத்தை இங்கே எழுதவும்...</string>
+    <string name="already_have_account">ஏற்கனவே கணக்கு உள்ளதா? உள்நுழையவும்</string>
+
+    <!-- Upload Screen Keys -->
+    <string name="add_photos_title">புகைப்படங்களைச் சேர்க்கவும்</string>
+    <string name="choose_add_photos_msg">%1$s க்கான கார் புகைப்படங்களை எவ்வாறு சேர்ப்பது என்பதைத் தேர்வுசெய்க</string>
+    <string name="camera">கேமரா</string>
+    <string name="single_photo">ஒற்றை புகைப்படம்</string>
+    <string name="multiple_photos">பல புகைப்படங்கள்</string>
+    <string name="vehicle_inspection">வாகன ஆய்வு</string>
+    <string name="upload_header_msg">AI சேதத்தைக் கண்டறிய கார் புகைப்படங்களைப் பதிவேற்றவும்</string>
+    <string name="photos_added_status">%1$d புகைப்படம்(கள்) சேர்க்கப்பட்டது</string>
+    <string name="tap_to_add_photo">கார் புகைப்படத்தைச் சேர்க்க தட்டவும்</string>
+    <string name="scanning_status">ஸ்கேன் செய்கிறது %1$d / %2$d...</string>
+    <string name="scan_photos_button">%1$d புகைப்படத்தை(களை) ஸ்கேன் செய்யவும்</string>
+    <string name="ai_marked_images_header">📸 AI குறிக்கப்பட்ட படங்கள்</string>
+    <string name="view_full_report">முழு அறிக்கையைப் பார்க்கவும்</string>
+    <string name="scan_again">மீண்டும் ஸ்கேன் செய்யவும்</string>
+    <string name="ai_detection_summary">🤖 AI கண்டறிதல் சுருக்கம்</string>
+    <string name="no_damage">சேதம் இல்லை</string>
+    <string name="minor_damage">சிறிய சேதம்</string>
+    <string name="moderate_damage">மிதமான சேதம்</string>
+    <string name="severe_damage">கடுமையான சேதம்</string>
+    <string name="detected_issues">கண்டறியப்பட்ட சிக்கல்கள்:</string>
+    <string name="photo_index">புகைப்படம் %1$d</string>
+    <string name="damage_percent_label">%1$d%% சேதம்</string>
+    <string name="original_label">அசல்</string>
+    <string name="ai_marked_label">AI குறிக்கப்பட்டது</string>
+
+    <!-- History Screen Keys -->
+    <string name="overall_inspection_score">ஒட்டுமொத்த ஆய்வு மதிப்பெண்</string>
+    <string name="points_verified">%1$d / %2$d புள்ளிகள் சரிபார்க்கப்பட்டன</string>
+    <string name="detailed_analysis">விரிவான பகுப்பாய்வு</string>
+    <string name="ai_comparison_header">📸 AI ஒப்பீட்டு காட்சி</string>
+    <string name="interior_analysis">உட்புற பகுப்பாய்வு</string>
+    <string name="items_inspected">%1$d / %2$d பொருட்கள் ஆய்வு செய்யப்பட்டன</string>
+    <string name="cabin_electronics_msg">கேபின் எலக்ட்ரானிக்ஸ் சரிபார்ப்பு</string>
+    <string name="upholstery_seat_msg">அலங்காரம் மற்றும் இருக்கை நிலை</string>
+    <string name="tech_features_msg">தொழில்நுட்ப அம்சங்கள் கண்டறிதல்</string>
+    <string name="exterior_analysis">வெளிப்புற பகுப்பாய்வு</string>
+    <string name="body_panel_paint_msg">பாடி பேனல் மற்றும் பெயிண்ட் சோதனை</string>
+    <string name="glass_mirror_msg">கண்ணாடி மற்றும் கண்ணாடி ஒருமைப்பாடு</string>
+    <string name="lights_signaling_msg">விளக்குகள் மற்றும் சமிக்ஞை அமைப்பு</string>
+    <string name="paperwork_verification">ஆவணங்கள் சரிபார்ப்பு</string>
+    <string name="verified_label">%1$d / %2$d சரிபார்க்கப்பட்டது</string>
+    <string name="rc_ownership_msg">RC மற்றும் உரிமை ஆவணங்கள்</string>
+    <string name="insurance_puc_msg">காப்பீடு மற்றும் PUC செல்லுபடியாகும்</string>
+    <string name="service_history_msg">சேவை வரலாற்று பதிவுகள்</string>
+    <string name="good_condition">நல்ல நிலை</string>
+    <string name="needs_attention">கவனம் தேவை</string>
+    <string name="excellent_condition">சிறந்த நிலை</string>
+    <string name="critical_condition">மோசமான நிலை கண்டறியப்பட்டது</string>
+
+    <!-- Interior/Exterior Category Keys -->
+    <string name="completed_percent_label">%1$d%% முடிந்தது (%2$d / %3$d)</string>
+    <string name="save_progress">முன்னேற்றத்தைச் சேமிக்கவும்</string>
+    <string name="saved_label">சேமிக்கப்பட்டது</string>
+    <string name="awesome_label">அருமை!</string>
+    <string name="interior_category_dashboard">🧼 டாஷ்போர்டு மற்றும் பேனல்கள்</string>
+    <string name="interior_category_ac">❄️ ஏர் கண்டிஷனிங்</string>
+    <string name="interior_category_electronics">🔊 எலக்ட்ரானிக்ஸ்</string>
+    <string name="interior_category_cluster">💡 கிளஸ்டர்</string>
+    <string name="interior_category_doors">🚪 கதவுகள் மற்றும் பூட்டுகள்</string>
+    <string name="interior_category_cleanliness">🧴 தூய்மை</string>
+    <string name="interior_category_storage">🧳 சேமிப்பு</string>
+    <string name="interior_category_safety">🛑 பாதுகாப்பு</string>
+    <string name="interior_category_accessories">🔌 பாகங்கள்</string>
+
+    <string name="exterior_category_body">🚗 உடல் பேனல்கள் மற்றும் பெயிண்ட்</string>
+    <string name="exterior_category_glass">🪟 கண்ணாடி மற்றும் கண்ணாடிகள்</string>
+    <string name="exterior_category_lights">💡 விளக்குகள் மற்றும் குறிகாட்டிகள்</string>
+    <string name="exterior_category_tires">🛞 டயர்கள் மற்றும் சக்கரங்கள்</string>
+    <string name="exterior_category_safety">🚨 பாதுகாப்பு மற்றும் பாகங்கள்</string>
+
+    <string name="paper_category_rc">📄 பதிவு சான்றிதழ் (RC)</string>
+    <string name="paper_category_insurance">🛡️ காப்பீட்டு கொள்கை</string>
+    <string name="paper_category_puc">🔧 மாசுபாடு (PUC)</string>
+    <string name="paper_category_service">🧾 சேவை வரலாறு</string>
+    <string name="paper_category_tax">💰 சாலை வரி ரசீது</string>
+    <string name="paper_category_loan">🏦 கடன் / அடமானம் (HP)</string>
+    <string name="paper_category_ownership">🔄 உரிமை மாற்றம்</string>
+    <string name="paper_category_accident">🚨 விபத்து வரலாறு</string>
+    <string name="paper_category_police">🔍 காவல்துறை மற்றும் சட்ட அனுமதி</string>
+
+    <string name="msg_fill_fields">அனைத்து துறைகளையும் நிரப்பவும்</string>
+    <string name="msg_login_success">உள்நுழைவு வெற்றி!</string>
+    <string name="msg_login_failed">உள்நுழைவு தோல்வியுற்றது</string>
+    <string name="msg_registration_success">பதிவு வெற்றி! தயவுசெய்து உள்நுழையவும்.</string>
+    <string name="msg_registration_failed">பதிவு தோல்வியுற்றது</string>
+
+    <!-- Report Screen Keys -->
+    <string name="ai_diagnostic_report">AI கண்டறியும் அறிக்கை</string>
+    <string name="ai_scan_results">AI ஸ்கேன் முடிவுகள்</string>
+    <string name="complete_analysis_subtitle">முழுமையான வாகன நிலை பகுப்பாய்வு</string>
+    <string name="overall_vehicle_health">ஒட்டுமொத்த வாகன ஆரோக்கியம்</string>
+    <string name="overall_ai_scan">ஒட்டுமொத்த AI ஸ்கேன்</string>
+    <string name="comprehensive_scan_msg">அனைத்து உள்ளீடுகளின் அடிப்படையில் விரிவான ஸ்கேன்</string>
+    <string name="score_reflects_msg">மதிப்பெண் ஆய்வு முழுமை மற்றும் நிலையைக் குறிக்கிறது</string>
+    <string name="warning_items_missed">எச்சரிக்கை: %1$d பொருட்கள் தவறவிடப்பட்டன</string>
+    <string name="please_complete_checks">அனைத்து சோதனைகளையும் முடிக்கவும்</string>
+    <string name="all_points_verified">அனைத்து புள்ளிகளும் சரிபார்க்கப்பட்டன</string>
+    <string name="dashboard_cabin_msg">டாஷ்போர்டு மற்றும் கேபின் ஒழுங்காக உள்ளன</string>
+    <string name="inspect_body_lights">உடல் பேனல்கள் மற்றும் விளக்குகளை ஆய்வு செய்யுங்கள்</string>
+    <string name="body_paint_verified">உடல் மற்றும் வண்ணப்பூச்சு தரம் சரிபார்க்கப்பட்டது</string>
+    <string name="structural_integrity_checked">கட்டமைப்பு ஒருமைப்பாடு சரிபார்க்கப்பட்டது</string>
+    <string name="docs_pending_msg">எச்சரிக்கை: %1$d ஆவணங்கள் நிலுவையில் உள்ளன</string>
+    <string name="verify_rc_ins_puc">RC, காப்பீடு மற்றும் PUC ஐ சரிபார்க்கவும்</string>
+    <string name="all_docs_verified">அனைத்து அத்தியாவசிய ஆவணங்களும் சரிபார்க்கப்பட்டன</string>
+    <string name="legal_service_records_clear">சட்ட மற்றும் சேவை பதிவுகள் தெளிவாக உள்ளன</string>
+    <string name="save_to_history">வரலாற்றில் சேமிக்கவும்</string>
+    <string name="saved_to_history">வரலாற்றில் சேமிக்கப்பட்டது</string>
+    <string name="msg_report_saved">அறிக்கை வரலாற்றில் சேமிக்கப்பட்டது! முன்னேற்றம் மீட்டமைக்கப்பட்டது.</string>
+    <string name="date_label">தேதி: %1$s</string>
+    <string name="score_label">மதிப்பெண்: %1$d%%</string>
+    <string name="status_good">நல்லது</string>
+    <string name="status_fair">சுமார்</string>
+    <string name="status_critical">மோசம்</string>
+    <string name="select_your_car">உங்கள் காரைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="error_prefix">பிழை: %1$s</string>
+
+    <!-- Interior Items -->
+    <string name="seat_fabric_check">இருக்கை துணி/தோல் நிலை</string>
+    <string name="driver_seat_wear">ஓட்டுநர் இருக்கையில் அதிக தேய்மானம்</string>
+    <string name="seat_foam_sag">இருக்கை நுரை தொய்வு</string>
+    <string name="seat_adj_check">இருக்கை சரிசெய்தல் வேலை செய்கிறது</string>
+    <string name="seat_belts_check">இருக்கை பட்டைகள் நிலை</string>
+    
+    <string name="dashboard_cracks">டேஷ்போர்டில் விரிசல்கள்</string>
+    <string name="loose_panels">தளர்வான பேனல்கள்</string>
+    <string name="dash_alignment">டேஷ்போர்டு சீரமைப்பு</string>
+    <string name="sticky_buttons">ஒட்டும் பொத்தான்கள்</string>
+    
+    <string name="ac_cooling">ஏசி குளிர்ச்சி</string>
+    <string name="heater_working">ஹீட்டர் வேலை செய்கிறது</string>
+    <string name="airflow_vents">வென்ட்களில் இருந்து காற்று ஓட்டம்</string>
+    <string name="strange_smells">விசித்திரமான வாசனை</string>
+    <string name="ac_display_working">காட்சி வேலை செய்கிறது</string>
+    
+    <string name="touchscreen_check">தொடுதிரை</string>
+    <string name="speakers_clarity">ஸ்பீக்கர்கள் தெளிவு</string>
+    <string name="bluetooth_carplay">புளூடூத்/கார்ப்ளே</string>
+    <string name="reverse_camera">ரிவர்ஸ் கேமரா</string>
+    <string name="steering_controls">ஸ்டீயரிங் கட்டுப்பாடுகள்</string>
+    
+    <string name="warning_lights">எச்சரிக்கை விளக்குகள்</string>
+    <string name="odometer_consistency">ஓடோமீட்டர் நிலைத்தன்மை</string>
+    <string name="speedometer_accuracy">ஸ்பீடோமீட்டர் துல்லியம்</string>
+    <string name="cluster_backlight">பின்னொளி</string>
+    
+    <string name="power_windows">பவர் விண்டோஸ்</string>
+    <string name="central_locking">மத்திய பூட்டுதல்</string>
+    <string name="door_handles">கதவு கைப்பிடிகள்</string>
+    <string name="closing_sound">மூடும் சத்தம்</string>
+    
+    <string name="moldy_smell">ஈரமான அல்லது பூஞ்சை வாசனை</string>
+    <string name="water_damage">தண்ணீர் சேதம்</string>
+    <string name="mold_under_mats">பாய்களுக்கு அடியில் பூஞ்சை</string>
+    <string name="fuel_chem_smell">எரிபொருள் அல்லது ரசாயன வாசனை</string>
+    
+    <string name="glove_box_check">கையுறை பெட்டி</string>
+    <string name="cup_holders_check">கப் ஹோல்டர்கள்</string>
+    <string name="center_console_check">மெயின் கன்சோல்</string>
+    <string name="boot_lining_check">பூட் லைனிங்</string>
+    
+    <string name="airbag_indicators">ஏர்பேக் குறிகாட்டிகள்</string>
+    <string name="child_lock_check">குழந்தை பூட்டு</string>
+    <string name="isofix_mounts">ISOFIX மவுண்ட்கள்</string>
+    <string name="pretensioners_check">பிரிடென்ஷனர்கள்</string>
+    
+    <string name="interior_lights">உட்புற விளக்குகள்</string>
+    <string name="usb_ports">USB போர்ட்கள்</string>
+    <string name="sunroof_controls">சன்ரூஃப் கட்டுப்பாடுகள்</string>
+    <string name="power_mirrors">பவர் கண்ணாடிகள்</string>
+</resources>
