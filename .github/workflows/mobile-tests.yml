@@ -1,0 +1,62 @@
+name: Mobile Application Automated Testing
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'frount end/**'
+      - 'testing/mobile/**'
+      - '.github/workflows/mobile-tests.yml'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'frount end/**'
+      - 'testing/mobile/**'
+  workflow_dispatch:
+
+jobs:
+  android-build-and-contracts:
+    name: Android Gradle Build, Unit Tests & Mobile Contract Suite
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 11
+        uses: actions/setup-java@v4
+        with:
+          java-version: '11'
+          distribution: 'temurin'
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install Python test dependencies
+        run: pip install -r testing/requirements.txt
+
+      - name: Run Mobile Contract & Localization Tests
+        run: |
+          pytest testing/mobile/tests/appium/test_mobile_contracts.py -v \
+            --junitxml=testing/mobile/reports/mobile_junit.xml \
+            --html=testing/mobile/reports/mobile_report.html \
+            --self-contained-html
+
+      - name: Grant Gradlew Execute Permission & Run Android Unit Tests
+        working-directory: frount end/Safecar
+        run: |
+          chmod +x gradlew
+          ./gradlew testDebugUnitTest assembleDebug --no-daemon
+
+      - name: Upload Mobile Test Reports & Debug APK
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-test-reports
+          path: |
+            testing/mobile/reports/
+            frount end/Safecar/app/build/outputs/apk/debug/
+            frount end/Safecar/app/build/reports/tests/
+          retention-days: 14

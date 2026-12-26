@@ -1,0 +1,31 @@
+{
+  "environment": "local-staging",
+  "profiles": [
+    {
+      "name": "baseline_smoke",
+      "vus": 5,
+      "duration": "15s",
+      "thresholds": {
+        "http_req_failed": "rate<0.01",
+        "http_req_duration_p95_ms": 500
+      }
+    },
+    {
+      "name": "moderate_load",
+      "vus": 25,
+      "duration": "30s",
+      "thresholds": {
+        "http_req_failed": "rate<0.01",
+        "http_req_duration_p95_ms": 800
+      }
+    },
+    {
+      "name": "spike_test",
+      "stages": [
+        { "duration": "10s", "target": 5 },
+        { "duration": "15s", "target": 50 },
+        { "duration": "10s", "target": 5 }
+      ]
+    }
+  ]
+}

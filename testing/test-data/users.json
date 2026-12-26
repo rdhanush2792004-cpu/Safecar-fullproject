@@ -1,0 +1,28 @@
+{
+  "valid_test_user": {
+    "email": "qa.tester@safecar.local",
+    "password": "SafeCarTest!2026"
+  },
+  "invalid_users": [
+    {
+      "email": "nonexistent@safecar.local",
+      "password": "WrongPassword123"
+    },
+    {
+      "email": "",
+      "password": "SafeCarTest!2026"
+    },
+    {
+      "email": "qa.tester@safecar.local",
+      "password": ""
+    },
+    {
+      "email": "not-an-email",
+      "password": "SafeCarTest!2026"
+    }
+  ],
+  "otp_test_user": {
+    "email": "otp.tester@safecar.local",
+    "invalid_otp": "000000"
+  }
+}

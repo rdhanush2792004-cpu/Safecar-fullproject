@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+website/node_modules/
+website/test-results/
+website/playwright-report/
+**/reports/*.html
+**/reports/*.xml
+**/reports/*.json
+**/reports/*.csv
+!**/reports/.gitkeep

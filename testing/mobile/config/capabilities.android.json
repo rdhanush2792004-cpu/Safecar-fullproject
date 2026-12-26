@@ -1,0 +1,11 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "Android Emulator",
+  "appium:platformVersion": "14.0",
+  "appium:appPackage": "com.example.safecar",
+  "appium:appActivity": "com.example.safecar.MainActivity",
+  "appium:autoGrantPermissions": true,
+  "appium:noReset": false,
+  "appium:newCommandTimeout": 120
+}

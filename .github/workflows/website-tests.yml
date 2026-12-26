@@ -1,0 +1,55 @@
+name: Website Automated Testing
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'SafeCarWeb/**'
+      - 'testing/website/**'
+      - '.github/workflows/website-tests.yml'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'SafeCarWeb/**'
+      - 'testing/website/**'
+  workflow_dispatch:
+
+jobs:
+  playwright-e2e:
+    name: SafeCarWeb Build & Playwright E2E Suite
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install and Build SafeCarWeb
+        working-directory: SafeCarWeb
+        run: |
+          npm ci
+          npm run build
+
+      - name: Install Playwright & Chromium
+        working-directory: testing/website
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Run Playwright E2E Tests
+        working-directory: testing/website
+        run: npx playwright test
+
+      - name: Upload Playwright Reports & Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-playwright-reports
+          path: |
+            testing/website/reports/
+            testing/website/test-results/
+          retention-days: 14

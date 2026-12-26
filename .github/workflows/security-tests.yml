@@ -1,0 +1,66 @@
+name: Security and Vulnerability Testing
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'SafeCar/**'
+      - 'SafeCarWeb/**'
+      - 'frount end/**'
+      - 'testing/security/**'
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+    inputs:
+      run_zap_scan:
+        description: 'Run OWASP ZAP baseline scan against preview server'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+jobs:
+  sast-and-audit:
+    name: SAST, Secret Scan, Dependency Audit & Security Suite
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python Security Dependencies
+        run: pip install -r testing/requirements.txt
+
+      - name: Run Bandit SAST on Python AI Scripts
+        run: bandit -r SafeCar/AI/scripts -f json -o testing/security/reports/bandit.json || true
+
+      - name: Run npm audit on SafeCarWeb
+        working-directory: SafeCarWeb
+        run: npm audit --json > ../testing/security/reports/npm_audit.json || true
+
+      - name: Run SafeCar Security Test Suite
+        run: |
+          pytest testing/security/scanners/test_security_suite.py -v \
+            --junitxml=testing/security/reports/security_junit.xml \
+            --html=testing/security/reports/security_report.html \
+            --self-contained-html
+
+      - name: Upload Security Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-audit-reports
+          path: testing/security/reports/
+          retention-days: 30

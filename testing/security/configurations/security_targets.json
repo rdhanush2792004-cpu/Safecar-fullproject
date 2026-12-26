@@ -1,0 +1,20 @@
+{
+  "php_backend_dir": "SafeCar",
+  "python_ai_script": "SafeCar/AI/scripts/detect.py",
+  "web_frontend_dir": "SafeCarWeb",
+  "android_manifest": "frount end/Safecar/app/src/main/AndroidManifest.xml",
+  "expected_authenticated_endpoints": [
+    "get_history.php",
+    "save_report.php"
+  ],
+  "dangerous_unauthenticated_scripts": [
+    "debug_otp.php",
+    "get_latest_otp.php",
+    "list_users.php",
+    "wipe_history.php",
+    "reset_db.php",
+    "clean_history.php",
+    "setup_tables.php",
+    "update_users_table.php"
+  ]
+}

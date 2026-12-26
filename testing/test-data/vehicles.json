@@ -1,0 +1,24 @@
+{
+  "cars": [
+    "Alto", "Swift", "Baleno", "Brezza", "Ertiga", "Grand Vitara",
+    "Santro", "i20", "Creta", "Venue", "XUV700", "Thar", "Scorpio",
+    "Innova", "Fortuner", "Glanza", "Sonet", "Seltos", "Harrier",
+    "Safari", "Nexon", "Punch"
+  ],
+  "checklist_totals": {
+    "interior": 43,
+    "exterior": 25,
+    "paperwork": 42,
+    "all": 110
+  },
+  "languages": ["en", "ta", "hi", "te"],
+  "sample_inspection": {
+    "carName": "Toyota Glanza",
+    "carNumber": "TN09AB1234",
+    "interior": 35,
+    "exterior": 20,
+    "paperwork": 38,
+    "status": "Good",
+    "description": "Automated QA test inspection record"
+  }
+}

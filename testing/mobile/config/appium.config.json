@@ -1,0 +1,14 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 4723,
+    "basePath": "/"
+  },
+  "timeouts": {
+    "implicitWaitMs": 5000,
+    "explicitWaitMs": 15000,
+    "commandTimeoutSec": 120
+  },
+  "appPackage": "com.example.safecar",
+  "appActivity": "com.example.safecar.MainActivity"
+}

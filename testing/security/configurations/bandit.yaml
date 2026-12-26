@@ -1,0 +1,5 @@
+exclude_dirs:
+  - testing/.venv
+  - SafeCarWeb/node_modules
+skips: []
+tests: []
